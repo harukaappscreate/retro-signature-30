@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>RETRO SIGNATURE 30</title>
+<meta name="description" content="A typewriter made of 57 pieces of one circuit board. Type a name, push the lever, and it plays the theme song of that name.">
+<!-- RETRO SIGNATURE 30, (c) 2026 haruka_apps, MIT License. three.js (c) 2010-2026 three.js authors, MIT License. Special Elite (c) Astigmatic, Apache License 2.0. Everything is in this one file; it asks no other server for anything. -->
+<style>
+@font-face{font-family:Elite;src:url(data:font/woff2;base64,@FONT@) format("woff2");font-display:block}
+:root{--table:#d8cfbf;--ink:#2b2823;--quiet:#5d5548;--black:#1c1d20;--gold:#e3b567;--paper:#f4ecd6;--line:#a99c86}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--table);color:var(--ink);font:16px/1.55 ui-sans-serif,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+#stage{position:relative;height:min(66svh,720px);min-height:320px}
+#gl{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab;outline-offset:-3px}
+#lang{position:absolute;top:10px;right:10px}
+h1{position:absolute;left:16px;top:10px;margin:0;max-width:min(15em,72%);font:400 clamp(19px,2.6vw,30px)/1.2 Elite,serif;pointer-events:none;text-wrap:balance;transition:opacity .5s}h1.off{opacity:0}
+button,input,a.b{font:inherit;color:inherit}
+button{border:1px solid var(--line);border-radius:6px;background:#e8dfcf;padding:8px 13px;min-height:42px;cursor:pointer}
+button:hover{background:#f0e8da}button:disabled{opacity:.45;cursor:default}
+button[aria-pressed=true]{background:var(--black);color:var(--gold);border-color:var(--black)}
+:focus-visible{outline:3px solid #7a5a1e;outline-offset:2px}
+main{max-width:760px;margin:0 auto;padding:12px 16px 56px}
+.row{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;margin:10px 0}
+#name{width:min(100%,330px);min-height:54px;border:1px solid var(--line);border-radius:3px;background:var(--paper);font:400 27px/1 Elite,monospace;text-align:center;text-transform:uppercase;padding:8px 6px 4px}
+#name::placeholder{color:#9c917c;font-size:20px}
+#go{background:var(--black);color:var(--gold);border-color:var(--black);min-height:54px;min-width:200px;font-size:17px}#go:hover{background:#303237}
+#letters{display:flex;justify-content:center;gap:3px;min-height:52px;margin:2px 0}
+#letters span{display:grid;justify-items:center;width:38px;padding:4px 0 2px;border-radius:4px;font:400 21px/1.15 Elite,monospace;transition:background .25s,color .25s}
+#letters small{font:13px/1.3 ui-sans-serif,-apple-system,sans-serif;color:var(--quiet);transition:color .25s}
+#letters .on{background:var(--black);color:var(--gold)}#letters .on small{color:var(--gold)}
+label{display:flex;gap:9px;align-items:center}input[type=range]{width:150px;height:30px;accent-color:#7a5a1e}
+output{font-variant-numeric:tabular-nums;min-width:3.4em}
+h2{font:400 24px/1.25 Elite,serif;margin:44px 0 8px;text-wrap:balance}
+p{margin:8px 0;max-width:66ch}
+table{border-collapse:collapse;width:100%;margin:12px 0}td,th{border:1px solid var(--line);padding:7px 4px;text-align:center;font-weight:400}th{color:var(--quiet)}td{font-family:Elite,monospace;font-size:18px}
+.scroll{overflow-x:auto}.quiet{color:var(--quiet);font-size:14.5px}a{color:#6b4a12}
+#say{min-height:1.5em;text-align:center;color:var(--quiet);margin:4px auto}
+@media (max-width:560px){#stage{display:flex;flex-direction:column;height:58svh}h1{position:static;max-width:none;padding:12px 116px 0 16px}#gl{flex:1;min-height:0}#looks{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin:2px -16px 12px;padding:4px 16px;scrollbar-width:none}#looks button{flex:none}#letters span{width:9.6vw;max-width:38px;font-size:19px}#go,#name{width:100%}main{padding-top:6px}}
+</style>
+</head>
+<body>
+<div id="stage">
+<canvas id="gl" tabindex="0" data-a="machine" aria-label="A typewriter made of circuit boards. Its keys and its lever work."></canvas>
+<h1 data-t="head">Type a name. It plays that name’s theme song.</h1>
+<button id="lang" lang="ja">日本語</button>
+</div>
+<main>
+<div class="row" id="looks" role="group" data-a="look" aria-label="Look at"><button data-v="all" aria-pressed="true" data-t="v1">Machine</button><button data-v="paper" data-t="v2">Paper</button><button data-v="wires" data-t="v3">Gold wires</button><button data-v="back" data-t="v4">Back</button><button data-v="apart" data-t="v5">Taken apart</button><button data-v="board" data-t="v6">One board</button></div>
+<div class="row"><input id="name" type="text" maxlength="17" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" enterkeyhint="go" placeholder="YOUR NAME" data-p="yours" aria-label="Name, up to 16 letters" data-a="name"><button id="go" disabled data-t="push">Push the lever</button></div>
+<div id="letters" aria-hidden="true"></div>
+<p id="say" role="status"></p>
+<div class="row" id="try"><button>HARUKA_APPS</button><button>BACH</button><button>ALICE</button><button>RETRO JAM</button></div>
+<div class="row"><label><span data-t="volume">Volume</span><input id="vol" type="range" min="0" max="1" step=".01" value=".7"></label><label><span data-t="speed">Speed</span><input id="speed" type="range" min="0" max="1" step=".01" value=".5"><output id="speedv">1.00</output></label></div>
+<div class="row"><button id="save" disabled data-t="save">Save the tune (WAV)</button><button id="link" disabled data-t="link">Copy a link to this name</button></div>
+
+<h2 data-t="h2a">The letters are the notes</h2>
+<p data-t="p1">The first two bars are your name, letter by letter. Composers have hidden names in music this way for a long time: the alphabet is folded into rows of seven.</p>
+<div class="scroll"><table><tr><th>la</th><th>si</th><th>do</th><th>re</th><th>mi</th><th>fa</th><th>sol</th></tr><tr><td>A H O V</td><td>B I P W</td><td>C J Q X</td><td>D K R Y</td><td>E L S Z</td><td>F M T</td><td>G N U</td></tr></table></div>
+<p data-t="p2">Key, speed, major or minor, bass and drums come from the whole name. There is no chance in it: the same name gives the same tune, here and on the board.</p>
+<h2 data-t="h2b">The gold fan is the wiring</h2>
+<p data-t="p3">Thirty keys, thirty gold lines, thirty bars that meet in the middle, like the type of an old typewriter. They are not decoration. Each line carries one key to the chips behind the fan, all on the front of the board, without a single hole. Press a key, and its line lights up.</p>
+<h2 data-t="h2c">One board, 57 pieces</h2>
+<p data-t="p4">The deck, the sides, the paper, the platen, the lever, even the key tops are cut from one circuit board of 250 x 421.5 mm. They plug into each other and are held by solder. The pictures on this machine are the files for the factory.</p>
+<p class="quiet"><span data-t="p5">The board has not been built yet. Sound, tune and paper on this page come from the same program as on the board. The keys and the lever move more here than they would. The name stays in this page and is sent nowhere.</span> <a href="https://github.com/harukaappscreate/retro-signature-30" data-t="files">Files and details on GitHub</a></p>
+</main>
+<script>@APP@</script>
+</body>
+</html>

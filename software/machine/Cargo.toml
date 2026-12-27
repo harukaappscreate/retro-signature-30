@@ -1,0 +1,10 @@
+[package]
+name = "signature-machine"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Keys, paper and knobs of the typewriter. Knows neither the ESP32 nor the browser"
+
+[dependencies]
+signature-tune = { path = "../tune" }
+signature-sound = { path = "../sound" }

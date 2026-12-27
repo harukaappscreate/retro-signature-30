@@ -1,0 +1,14 @@
+# build outputs
+target/
+node_modules/
+__pycache__/
+*.pyc
+/hardware/images/
+/hardware/root_uuid.json
+/hardware/symbol_records.json
+fp-info-cache
+*-backups/
+*.kicad_prl
+
+# macOS
+.DS_Store

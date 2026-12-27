@@ -1,0 +1,4103 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "e71f901f-a68d-43a5-9e56-f56770b536a5")
+  (paper "A3")
+  (title_block
+    (title "RETRO SIGNATURE 30 - Keys")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols
+    (symbol "SignParts:SW_Push"
+      (pin_numbers hide)
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "SW"
+        (at 1.27 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "SW_Push"
+        (at 0 -1.524 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "switch normally-open pushbutton push-button"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Push button switch, generic, two pins"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "SW_Push_0_1"
+        (circle
+          (center -2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 1.27)
+            (xy 0 3.048))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.27)
+            (xy -2.54 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "power:GND"
+      (power)
+      (pin_names
+        (offset 0))
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0) hide
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))))
+    (symbol "SignParts:Conn_01x02"
+      (pin_names
+        (offset 1.016) hide)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "J"
+        (at 0 2.54 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x02"
+        (at 0 -5.08 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27)) hide))
+      (symbol "Conn_01x02_1_1"
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 1.27)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))))
+  (text "30 keys. The wire of each key goes through its gold bar in the fan. Pressed = low"
+    (at 24.86 35.48 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "6df841a0-0c77-4d47-8e6d-a22a03e7ac84"))
+  (polyline
+    (pts
+      (xy 22.86 30.48)
+      (xy 374.3 30.48)
+      (xy 374.3 96.672)
+      (xy 22.86 96.672)
+      (xy 22.86 30.48))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "578442dd-5e97-4975-8c17-3ee3bc8b3388"))
+  (text "Space bar: two switches, one wire"
+    (at 24.86 105.672 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "35b9ca16-2abf-4862-86ac-cec7806c30e3"))
+  (polyline
+    (pts
+      (xy 22.86 100.672)
+      (xy 114.58 100.672)
+      (xy 114.58 124.72)
+      (xy 22.86 124.72)
+      (xy 22.86 100.672))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "663982c3-afe5-4296-bea5-b67360afdf54"))
+  (text "Lever: its switch sits on the left side plate, which is another board. Two solder joints at the tab of the deck join them"
+    (at 24.86 133.72 0)
+    (effects
+      (font
+        (size 1.6 1.6) bold)
+      (justify left bottom))
+    (uuid "3c1fbc66-2740-4076-a893-88bf444ac27c"))
+  (polyline
+    (pts
+      (xy 22.86 128.72)
+      (xy 242.61 128.72)
+      (xy 242.61 154.8)
+      (xy 22.86 154.8)
+      (xy 22.86 128.72))
+    (stroke
+      (width 0.15)
+      (type dash))
+    (uuid "ce58f3e3-0971-4ad9-b898-1b49a781ac1f"))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 44.45 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a9304d02-eab4-4df5-a745-6184a73507f1")
+    (property "Reference" "SW1"
+      (at 41.91 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Q"
+      (at 41.91 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 44.45 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 44.45 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 44.45 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "01164f51-82fb-43b2-9bae-aa4e7074a540"))
+    (pin "2"
+      (uuid "6942f66b-5201-4e09-8c58-95991e789784"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW1")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 39.37 46.99)
+      (xy 36.83 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e4e8ce9a-ad1b-4bb0-86a7-7ef6620be0f8"))
+  (global_label "K_Q"
+    (shape bidirectional)
+    (at 36.83 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "c3037cea-6873-4858-ac9a-0afd101be4ff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 36.83 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 49.53 46.99)
+      (xy 52.07 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "854cb396-1515-4923-8a83-101dd83e7bd4"))
+  (symbol
+    (lib_id "power:GND")
+    (at 52.07 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "e634d838-606b-47fb-99c1-a9109784b658")
+    (property "Reference" "#PWR_KEYS_01"
+      (at 52.07 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 52.07 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 52.07 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 52.07 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e96f25be-4aa9-468d-868e-8f0a2701054d"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_01")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 81.28 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "30da647f-c150-45bb-b0ff-eacc17ac427c")
+    (property "Reference" "SW2"
+      (at 78.74 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "A"
+      (at 78.74 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 81.28 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 81.28 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 81.28 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a7848d3c-070b-4347-b15b-8b559edc36b5"))
+    (pin "2"
+      (uuid "5b16ec82-79d5-4b2f-a085-3a767e610a79"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 76.2 46.99)
+      (xy 73.66 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ada1499c-2d1e-46fa-a559-73d6a5690372"))
+  (global_label "K_A"
+    (shape bidirectional)
+    (at 73.66 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "5f3fbe38-68d9-4c96-bdd9-33f37674be56")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 73.66 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 86.36 46.99)
+      (xy 88.9 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cc1de7eb-c143-4b31-9b1f-6917364716a7"))
+  (symbol
+    (lib_id "power:GND")
+    (at 88.9 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "8fe12ccc-dd6b-44c1-8361-25f299f400ab")
+    (property "Reference" "#PWR_KEYS_02"
+      (at 88.9 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 88.9 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 88.9 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 88.9 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ad661d29-e7f6-48c3-9f36-af4d75942c99"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_02")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 119.38 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "fa0301b3-5cda-4263-a927-610d7480b197")
+    (property "Reference" "SW3"
+      (at 116.84 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Z"
+      (at 116.84 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 119.38 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 119.38 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 119.38 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "61592000-4ddc-492d-8379-45d1988da71e"))
+    (pin "2"
+      (uuid "35b1fb4d-9a88-4d19-9eca-d6da9c15ee8a"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 114.3 46.99)
+      (xy 111.76 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "365b642d-8577-4fd2-8588-770669932c4f"))
+  (global_label "K_Z"
+    (shape bidirectional)
+    (at 111.76 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2411a9bb-15ba-4f44-9e8e-8973c49eb731")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 111.76 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 124.46 46.99)
+      (xy 127 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a7fe9617-04a4-4bf4-a13a-07908d870849"))
+  (symbol
+    (lib_id "power:GND")
+    (at 127 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "815b9d73-73fc-4aa5-a087-dfa273ba3786")
+    (property "Reference" "#PWR_KEYS_03"
+      (at 127 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 127 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 127 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 127 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "91678e36-ff3d-46d7-8351-34af9477829a"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_03")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 156.21 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a668eaa8-9204-4aa0-8afe-b414b63ab229")
+    (property "Reference" "SW4"
+      (at 153.67 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "W"
+      (at 153.67 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 156.21 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 156.21 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 156.21 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c41678d4-784e-4dde-bd24-9a19111d14e0"))
+    (pin "2"
+      (uuid "feb95f71-ca6d-4d2f-acd8-39defa4af2f9"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW4")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 46.99)
+      (xy 148.59 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0249793b-bbc8-4820-a680-a6b60b3be712"))
+  (global_label "K_W"
+    (shape bidirectional)
+    (at 148.59 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "85bec1ec-bc88-4b2c-93e9-a44116ee8670")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 148.59 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 161.29 46.99)
+      (xy 163.83 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2cd2d83b-8e5d-4368-b1c6-1739e1e35936"))
+  (symbol
+    (lib_id "power:GND")
+    (at 163.83 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "98c663d6-72af-4fa8-9c52-81eba64965bc")
+    (property "Reference" "#PWR_KEYS_04"
+      (at 163.83 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 163.83 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 163.83 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 163.83 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b0689224-2068-4f6c-a6f1-5d27ff190b03"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_04")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 194.31 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5c4e172c-d2f6-4d28-96b5-750ddcf91006")
+    (property "Reference" "SW5"
+      (at 191.77 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "S"
+      (at 191.77 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 194.31 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 194.31 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 194.31 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "46497952-d42d-4df7-9ddd-be121a692b99"))
+    (pin "2"
+      (uuid "c406cb4f-cf80-4561-b4a8-ce21a50ec15d"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW5")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 189.23 46.99)
+      (xy 186.69 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b502d301-bf65-4aa1-b599-523c3964a2df"))
+  (global_label "K_S"
+    (shape bidirectional)
+    (at 186.69 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "20eb2dda-0cdf-4e4a-95a9-4efd16445c22")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 186.69 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 199.39 46.99)
+      (xy 201.93 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2af25b76-5a46-416f-a218-d9de70d93d43"))
+  (symbol
+    (lib_id "power:GND")
+    (at 201.93 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "a02e2191-e7c3-4d0b-9380-2d6548b64631")
+    (property "Reference" "#PWR_KEYS_05"
+      (at 201.93 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 201.93 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 201.93 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 201.93 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ea69e2fd-9c99-4409-877d-015218e479cd"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_05")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 232.41 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1465754b-1dd7-4989-bc73-6bb6a916ae97")
+    (property "Reference" "SW6"
+      (at 229.87 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "X"
+      (at 229.87 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 232.41 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 232.41 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 232.41 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "25e02032-5194-44a4-957a-ab396713fdd8"))
+    (pin "2"
+      (uuid "e07975bc-b114-4e00-b220-17c4c7bbab46"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW6")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 227.33 46.99)
+      (xy 224.79 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2c041b87-f47b-40a6-a51d-3f798ebd8685"))
+  (global_label "K_X"
+    (shape bidirectional)
+    (at 224.79 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "ec6a4efa-c602-4c29-a24b-92c47796445c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 237.49 46.99)
+      (xy 240.03 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "acbafd6c-2cd9-437e-b804-6b3d1ccc31c7"))
+  (symbol
+    (lib_id "power:GND")
+    (at 240.03 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ef1c1d21-fc33-44b6-845d-cba9d0176cef")
+    (property "Reference" "#PWR_KEYS_06"
+      (at 240.03 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 240.03 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 240.03 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 240.03 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ea49abed-975e-408c-896d-252c3e1bba9b"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_06")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 269.24 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bf96f687-4c88-4358-b4d4-c25c2adb2238")
+    (property "Reference" "SW7"
+      (at 266.7 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "E"
+      (at 266.7 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 269.24 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 269.24 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 269.24 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0198f290-7db7-4d84-bf57-701a6b647699"))
+    (pin "2"
+      (uuid "9a6b018e-fa4f-4a75-bc92-1b16e580bbcd"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW7")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 264.16 46.99)
+      (xy 261.62 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2b8ed449-dcac-4794-877c-4e73d62ae58e"))
+  (global_label "K_E"
+    (shape bidirectional)
+    (at 261.62 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "7da858be-f0ab-4575-8354-d62745a17193")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 261.62 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 274.32 46.99)
+      (xy 276.86 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2643090f-d97c-4bce-b375-bcea76a37b9c"))
+  (symbol
+    (lib_id "power:GND")
+    (at 276.86 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "873034fe-5911-4f12-b115-c9843115b475")
+    (property "Reference" "#PWR_KEYS_07"
+      (at 276.86 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 276.86 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 276.86 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 276.86 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "284bc5e4-e5fa-442b-bd63-6f79221ab625"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_07")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 307.34 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6dfee1aa-1bb1-4303-8322-e50968870f8b")
+    (property "Reference" "SW8"
+      (at 304.8 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "D"
+      (at 304.8 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 307.34 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 307.34 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 307.34 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b8b5d90b-5a0e-445b-a73e-bfe90b70ba8f"))
+    (pin "2"
+      (uuid "32c30fa9-ac1c-4e05-b4f1-66857b943534"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW8")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 302.26 46.99)
+      (xy 299.72 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e8d5ee4d-5e7c-49dd-bcbd-d32f40f247c7"))
+  (global_label "K_D"
+    (shape bidirectional)
+    (at 299.72 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "e26aaf19-7df2-4f92-a7c1-b23922d1c1d6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 299.72 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 312.42 46.99)
+      (xy 314.96 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1b816c6e-9fdd-412e-bf16-6745a021c389"))
+  (symbol
+    (lib_id "power:GND")
+    (at 314.96 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "e9084efb-cc11-4a31-9b0e-4b2051277087")
+    (property "Reference" "#PWR_KEYS_08"
+      (at 314.96 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 314.96 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 314.96 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 314.96 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a7d6a686-a32d-4049-828c-8045ce777073"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_08")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 345.44 46.99 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bf174f4d-c1ec-4d2d-a08d-f75db15fd07e")
+    (property "Reference" "SW9"
+      (at 342.9 40.342 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "C"
+      (at 342.9 51.59 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 345.44 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 345.44 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 345.44 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "848ca9c4-ae90-49e9-91f5-f7654582cd41"))
+    (pin "2"
+      (uuid "38617c23-15b8-41cf-952a-de499b559f62"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW9")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 340.36 46.99)
+      (xy 337.82 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c31c1d14-acc4-4ffb-84a4-5dca2db0fceb"))
+  (global_label "K_C"
+    (shape bidirectional)
+    (at 337.82 46.99 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "873c73dc-e749-458e-b736-98f3dbe95552")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 350.52 46.99)
+      (xy 353.06 46.99))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a1f58ffe-ffa5-49ee-8ea8-f16fecd10538"))
+  (symbol
+    (lib_id "power:GND")
+    (at 353.06 46.99 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "eda06d6f-4f97-45f2-af9d-0177e72d70bd")
+    (property "Reference" "#PWR_KEYS_09"
+      (at 353.06 52.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 353.06 50.79 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 353.06 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 353.06 46.99 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "1981d241-7f2d-4368-ae6a-959c267ca8cd"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_09")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 44.45 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ce10638f-664c-4cbd-ad58-814d603963ea")
+    (property "Reference" "SW10"
+      (at 41.91 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "R"
+      (at 41.91 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 44.45 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 44.45 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 44.45 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "300501bf-1d1a-44bd-8a47-d3642b71d75c"))
+    (pin "2"
+      (uuid "3079a2db-f098-4e5d-970b-79a6d0edc3ee"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW10")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 39.37 60.96)
+      (xy 36.83 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b75a11d7-0c4a-4bd3-a2ba-f51cea6320da"))
+  (global_label "K_R"
+    (shape bidirectional)
+    (at 36.83 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "c4b7fddd-7869-494c-8768-f7f3c01c0463")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 36.83 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 49.53 60.96)
+      (xy 52.07 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "857a7711-2099-4b8c-8b5b-c7754582fa81"))
+  (symbol
+    (lib_id "power:GND")
+    (at 52.07 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "c0453029-4b3d-4144-b943-06822f98a2a2")
+    (property "Reference" "#PWR_KEYS_10"
+      (at 52.07 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 52.07 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 52.07 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 52.07 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "eb7586f2-6cb2-4bd5-8153-eb3247042452"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_10")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 81.28 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "141a0194-d986-49a8-a6d3-540b7140ecbe")
+    (property "Reference" "SW11"
+      (at 78.74 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "F"
+      (at 78.74 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 81.28 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 81.28 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 81.28 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9ea154b9-166c-4e07-8f80-edb3d9fa4f4d"))
+    (pin "2"
+      (uuid "bbec5c76-1af9-40cd-9866-6b392134ec4c"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW11")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 76.2 60.96)
+      (xy 73.66 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7e1af4da-ec53-43c3-ab0c-67cce59c62b9"))
+  (global_label "K_F"
+    (shape bidirectional)
+    (at 73.66 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "d6f0926e-33e2-4b69-8eb8-49ad4c961541")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 73.66 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 86.36 60.96)
+      (xy 88.9 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e50f014d-be4e-48bf-8778-792038dca4d6"))
+  (symbol
+    (lib_id "power:GND")
+    (at 88.9 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "fddac5da-462d-40b0-9165-fb209302ada3")
+    (property "Reference" "#PWR_KEYS_11"
+      (at 88.9 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 88.9 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 88.9 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 88.9 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "f30241de-ffb7-451d-84c4-f7dc5734678c"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_11")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 119.38 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "17dcb4e4-031c-48a2-b379-6ba469da98e9")
+    (property "Reference" "SW12"
+      (at 116.84 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "V"
+      (at 116.84 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 119.38 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 119.38 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 119.38 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "eeafb2da-21be-4fd8-a20e-c1850aab8b2a"))
+    (pin "2"
+      (uuid "0f875a7b-0f27-447b-91b3-77b17f759c5f"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW12")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 114.3 60.96)
+      (xy 111.76 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0ba4441a-3a6b-4842-97bd-9d93682688f3"))
+  (global_label "K_V"
+    (shape bidirectional)
+    (at 111.76 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "f9454436-9b9b-4aa4-8f65-e27fbe0d5c2c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 111.76 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 124.46 60.96)
+      (xy 127 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0799756c-b407-45c6-859c-1a6957462296"))
+  (symbol
+    (lib_id "power:GND")
+    (at 127 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ae615051-e076-4adb-89e5-b1c193a4b484")
+    (property "Reference" "#PWR_KEYS_12"
+      (at 127 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 127 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 127 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 127 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "9969045c-02d5-4b4f-8090-556f418ce1b4"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_12")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 156.21 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b89dc2fd-a4d0-4636-aa0b-1b09169be093")
+    (property "Reference" "SW13"
+      (at 153.67 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "T"
+      (at 153.67 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 156.21 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 156.21 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 156.21 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ad48b61b-bff7-4b1d-9acb-b602c1833f16"))
+    (pin "2"
+      (uuid "7d69c3cb-d1bd-430e-a1ee-dce2d7e94033"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW13")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 60.96)
+      (xy 148.59 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "06978734-3c65-47ff-856e-c2a0b8de901b"))
+  (global_label "K_T"
+    (shape bidirectional)
+    (at 148.59 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "033b5916-e0e9-4f04-8db0-a33daa62cb75")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 148.59 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 161.29 60.96)
+      (xy 163.83 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e5671c86-fc4b-4cf9-9368-d6915a5b5a6e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 163.83 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "f5263303-ec89-401b-94ce-670c24941299")
+    (property "Reference" "#PWR_KEYS_13"
+      (at 163.83 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 163.83 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 163.83 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 163.83 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3dd44d34-a490-48fb-969e-3977b6491bf2"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_13")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 194.31 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a25acb0b-dd38-40a0-9416-78a4cc87e8ec")
+    (property "Reference" "SW14"
+      (at 191.77 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "G"
+      (at 191.77 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 194.31 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 194.31 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 194.31 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "91f72f65-aa9d-4c28-be66-453c0395098d"))
+    (pin "2"
+      (uuid "a182e2b1-6559-4399-bd40-32d2750289d0"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW14")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 189.23 60.96)
+      (xy 186.69 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4ab60589-a5ea-48c8-b9fc-26d3e9999636"))
+  (global_label "K_G"
+    (shape bidirectional)
+    (at 186.69 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2c091a3a-35a0-47d9-9967-cfc951338d50")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 186.69 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 199.39 60.96)
+      (xy 201.93 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8ab5ba7f-195f-4eee-94cc-4d086cfb3b44"))
+  (symbol
+    (lib_id "power:GND")
+    (at 201.93 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "75dedd00-4487-4673-a16c-e79c3d98b0a3")
+    (property "Reference" "#PWR_KEYS_14"
+      (at 201.93 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 201.93 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 201.93 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 201.93 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e106d2be-1a90-415d-b5e7-37733dd2d434"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_14")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 232.41 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "43894706-cada-4574-a8ac-adc20ef2581f")
+    (property "Reference" "SW15"
+      (at 229.87 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "B"
+      (at 229.87 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 232.41 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 232.41 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 232.41 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d45a28e1-f358-46fe-ba54-583485adecca"))
+    (pin "2"
+      (uuid "7ae3841b-5117-431a-a004-cc46b00c9979"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW15")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 227.33 60.96)
+      (xy 224.79 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f4141ae5-1f4a-4ed5-9f06-5adc73762f8a"))
+  (global_label "K_B"
+    (shape bidirectional)
+    (at 224.79 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "d566f14f-34b1-4c4c-a2ef-55f8dea91659")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 224.79 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 237.49 60.96)
+      (xy 240.03 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3246203a-f8fd-4167-86e6-2a18ac39c38d"))
+  (symbol
+    (lib_id "power:GND")
+    (at 240.03 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "86fe0f6d-c2c2-4096-8779-8e516dd24f39")
+    (property "Reference" "#PWR_KEYS_15"
+      (at 240.03 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 240.03 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 240.03 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 240.03 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a580bdd7-fef9-403b-814f-79a4af834447"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_15")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 269.24 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "68d4a003-846a-4491-a989-c24cbb5812e5")
+    (property "Reference" "SW16"
+      (at 266.7 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "Y"
+      (at 266.7 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 269.24 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 269.24 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 269.24 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a1b9f134-b559-41ae-b944-cbb4f360dd52"))
+    (pin "2"
+      (uuid "9603494f-ac95-4ac8-8c96-4dd6e0ac1122"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW16")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 264.16 60.96)
+      (xy 261.62 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0a7a5a34-6cc0-42e9-b993-4a6b1de70e20"))
+  (global_label "K_Y"
+    (shape bidirectional)
+    (at 261.62 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "1a53a1c1-aff7-4e45-8002-bf93e3a79100")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 261.62 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 274.32 60.96)
+      (xy 276.86 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "db9511ea-d223-41db-90d8-333445ab67ac"))
+  (symbol
+    (lib_id "power:GND")
+    (at 276.86 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "aaab0efe-7a3b-4e74-9d00-3dd3acf6635d")
+    (property "Reference" "#PWR_KEYS_16"
+      (at 276.86 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 276.86 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 276.86 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 276.86 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "81547c00-df79-44af-b2e8-3caafe354a62"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_16")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 307.34 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "86b86e40-d2e2-45fb-b84e-e4532babe79e")
+    (property "Reference" "SW17"
+      (at 304.8 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "H"
+      (at 304.8 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 307.34 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 307.34 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 307.34 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c9b03894-ee67-4b90-9799-00a4abf093a3"))
+    (pin "2"
+      (uuid "de3862a0-3cbd-4144-9c58-d810c2fe6cf6"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW17")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 302.26 60.96)
+      (xy 299.72 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a1239752-4f9b-49d0-8849-9abce0fd2402"))
+  (global_label "K_H"
+    (shape bidirectional)
+    (at 299.72 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "f8fbba96-2334-4d44-b3ca-83b549b6952a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 299.72 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 312.42 60.96)
+      (xy 314.96 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e9ed56e9-7bfe-4351-9476-9e8014971ef2"))
+  (symbol
+    (lib_id "power:GND")
+    (at 314.96 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "327d9fd8-b22d-4223-8dfb-799ef36926ee")
+    (property "Reference" "#PWR_KEYS_17"
+      (at 314.96 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 314.96 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 314.96 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 314.96 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "6d42bc8a-5d2d-4b9d-b9be-48071fa42a36"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_17")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 345.44 60.96 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e09317c3-d241-44f0-9bda-7ef82f9a8e02")
+    (property "Reference" "SW18"
+      (at 342.9 54.312 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "N"
+      (at 342.9 65.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 345.44 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 345.44 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 345.44 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e925a9ea-28b6-4a4a-8eb1-c4ffbc1b384a"))
+    (pin "2"
+      (uuid "8e02dc2d-018a-43a5-aa85-b187cb05a0c6"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW18")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 340.36 60.96)
+      (xy 337.82 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7a73720f-b1cc-40f9-b714-279c1b3967df"))
+  (global_label "K_N"
+    (shape bidirectional)
+    (at 337.82 60.96 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "08128ec4-6692-4846-8ae3-270d17de6b13")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 337.82 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 350.52 60.96)
+      (xy 353.06 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "34b4a7fe-e1d0-4de7-a9d6-4edb2ce74dbb"))
+  (symbol
+    (lib_id "power:GND")
+    (at 353.06 60.96 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "53e9d853-84f5-4184-8077-89a5ff65479a")
+    (property "Reference" "#PWR_KEYS_18"
+      (at 353.06 66.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 353.06 64.76 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 353.06 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 353.06 60.96 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "af8ddb07-bebe-4e64-9fd6-d77a34118cee"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_18")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 44.45 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "5a6d39e4-f5d1-4aea-9d58-70fa8468e645")
+    (property "Reference" "SW19"
+      (at 41.91 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "U"
+      (at 41.91 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 44.45 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 44.45 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 44.45 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2afc0a29-e0ba-40fe-913b-a539e5480b75"))
+    (pin "2"
+      (uuid "0b1e75e3-f7cb-4803-a3d1-5a5985684451"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW19")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 39.37 76.2)
+      (xy 36.83 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "dc688219-e672-42db-9cdb-77ceebb71775"))
+  (global_label "K_U"
+    (shape bidirectional)
+    (at 36.83 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "825cdbca-6482-4437-8eef-e63dc877131d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 36.83 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 49.53 76.2)
+      (xy 52.07 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b9952715-120d-48d4-a97e-e4e9ed2cab3e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 52.07 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "9b13107c-1595-4c49-bfc2-5c9a9b394411")
+    (property "Reference" "#PWR_KEYS_19"
+      (at 52.07 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 52.07 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 52.07 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 52.07 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0d8ec6c8-73b6-41ba-879b-7848fb157a0e"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_19")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 81.28 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "62b6b6ae-7889-4398-9913-dd98ea6aac2e")
+    (property "Reference" "SW20"
+      (at 78.74 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "J"
+      (at 78.74 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 81.28 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 81.28 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 81.28 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "72c0f6b8-e7ba-49d2-a2f6-9f810c0f9ae5"))
+    (pin "2"
+      (uuid "7d64f5af-ae60-4268-a983-c69a9d46526c"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW20")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 76.2 76.2)
+      (xy 73.66 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9cd4d64e-1068-45f1-9426-476a686c48bc"))
+  (global_label "K_J"
+    (shape bidirectional)
+    (at 73.66 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "d9f82b34-2356-4c63-b703-928a2a54ad4d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 73.66 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 86.36 76.2)
+      (xy 88.9 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3894db19-0bb8-4cf5-b89a-8cd78c7b1114"))
+  (symbol
+    (lib_id "power:GND")
+    (at 88.9 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "bff801b6-23bf-42a4-a1c6-93d7aa927721")
+    (property "Reference" "#PWR_KEYS_20"
+      (at 88.9 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 88.9 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 88.9 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 88.9 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "79d8c42a-3d52-42ce-8656-a21e8452b144"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_20")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 119.38 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "37f97157-3410-4499-b8bf-f29bfd3f47b2")
+    (property "Reference" "SW21"
+      (at 116.84 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "M"
+      (at 116.84 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 119.38 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 119.38 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 119.38 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ba5b2262-9362-4a2e-b37e-61cb86f2c803"))
+    (pin "2"
+      (uuid "4c3ed5d0-cbf8-447c-bf02-46ff45ace47e"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW21")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 114.3 76.2)
+      (xy 111.76 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4732db97-7b96-4286-a8fb-c66bd11aa399"))
+  (global_label "K_M"
+    (shape bidirectional)
+    (at 111.76 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "518a1036-6ec6-4db8-9cbc-b8e348c8206e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 111.76 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 124.46 76.2)
+      (xy 127 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "817c07dc-edc6-4d67-a0ac-4298b732671d"))
+  (symbol
+    (lib_id "power:GND")
+    (at 127 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "73263e18-35d5-4944-a366-0b0477443c48")
+    (property "Reference" "#PWR_KEYS_21"
+      (at 127 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 127 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 127 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 127 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "18370921-19b4-4f29-8d20-a2cdbe759053"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_21")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 156.21 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e316a37d-c6c1-473d-b6fc-7116e220ad80")
+    (property "Reference" "SW22"
+      (at 153.67 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "I"
+      (at 153.67 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 156.21 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 156.21 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 156.21 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "ce22d8c2-9511-449f-a356-77ae898d4662"))
+    (pin "2"
+      (uuid "86642454-66ad-4ec6-86b6-2bc1d83b77f3"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW22")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 151.13 76.2)
+      (xy 148.59 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "aee6963c-854b-4980-ae96-dcac1905ae46"))
+  (global_label "K_I"
+    (shape bidirectional)
+    (at 148.59 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "ce456af5-26cb-4d0b-918a-ba8f6b994e10")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 148.59 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 161.29 76.2)
+      (xy 163.83 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fdf7a7b0-328d-411e-8739-6103a212be80"))
+  (symbol
+    (lib_id "power:GND")
+    (at 163.83 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "ae5c1946-0e29-4938-b348-e7ded8a4e875")
+    (property "Reference" "#PWR_KEYS_22"
+      (at 163.83 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 163.83 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 163.83 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 163.83 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "0c292a26-e32d-4e04-9782-cb4175aca8d6"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_22")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 194.31 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a88e1ecd-2ecd-429b-9a49-c1cb749e2fb8")
+    (property "Reference" "SW23"
+      (at 191.77 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "K"
+      (at 191.77 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 194.31 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 194.31 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 194.31 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "14a87c5d-2226-4002-bd98-878aebeb98bb"))
+    (pin "2"
+      (uuid "bdc94131-a430-42cd-a05c-be0b06d77f51"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW23")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 189.23 76.2)
+      (xy 186.69 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cfaee9e8-73d4-4984-9882-8208fc6aef14"))
+  (global_label "K_K"
+    (shape bidirectional)
+    (at 186.69 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "3840266a-41ad-4091-b5e8-03f380b3c2ff")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 186.69 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 199.39 76.2)
+      (xy 201.93 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0afbffc4-2871-48a8-99f6-3e2a59b48f56"))
+  (symbol
+    (lib_id "power:GND")
+    (at 201.93 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "72790659-a1bc-4acf-a1b5-9aad67841797")
+    (property "Reference" "#PWR_KEYS_23"
+      (at 201.93 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 201.93 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 201.93 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 201.93 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "651da8c4-15b5-45ad-b1bb-337d5bb8eb3f"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_23")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 234.95 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c414e81f-0c5b-4fc2-8a54-72638ac73b75")
+    (property "Reference" "SW24"
+      (at 232.41 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "DOT"
+      (at 232.41 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 234.95 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 234.95 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 234.95 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3c8719e9-f330-4b65-bf06-8e74792f81af"))
+    (pin "2"
+      (uuid "6953cd3f-c4b5-45af-904f-581208e2848c"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW24")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 229.87 76.2)
+      (xy 227.33 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8f1a352e-de6b-402b-ba63-838186cb8d70"))
+  (global_label "K_DOT"
+    (shape bidirectional)
+    (at 227.33 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "c547951e-ddd9-45b3-9477-9ea130acc19c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 227.33 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 240.03 76.2)
+      (xy 242.57 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "a570964d-b662-4819-903d-e0f8db88f11e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 242.57 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "1917befb-628a-4dde-8816-7cabcbdd6d66")
+    (property "Reference" "#PWR_KEYS_24"
+      (at 242.57 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 242.57 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 242.57 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 242.57 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a2f0657a-7f5e-43f0-a10c-751edbfe427b"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_24")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 271.78 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e1eb5064-5d87-4a4b-906a-0e7b428a6b88")
+    (property "Reference" "SW25"
+      (at 269.24 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "O"
+      (at 269.24 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 271.78 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 271.78 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 271.78 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "4cdd2b75-8e0a-4400-91b7-52723de27bda"))
+    (pin "2"
+      (uuid "0fcf0647-48c4-41df-a804-e19280cd77ab"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW25")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 266.7 76.2)
+      (xy 264.16 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "aaf1e80d-0eca-4ca5-8238-96571185cb08"))
+  (global_label "K_O"
+    (shape bidirectional)
+    (at 264.16 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "3be29712-8f8a-4691-842f-52b63ecdaf3f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 264.16 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 276.86 76.2)
+      (xy 279.4 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "19a8a5bc-6aa8-424f-9350-951649328443"))
+  (symbol
+    (lib_id "power:GND")
+    (at 279.4 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "9453c742-0f7d-4214-90ec-6c83ec5af657")
+    (property "Reference" "#PWR_KEYS_25"
+      (at 279.4 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 279.4 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 279.4 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 279.4 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "92f31083-680d-4a20-a8c9-0d1ebcb4080a"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_25")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 309.88 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "8f33c2e9-af10-49d0-97aa-57fc95143d61")
+    (property "Reference" "SW26"
+      (at 307.34 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "L"
+      (at 307.34 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 309.88 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 309.88 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 309.88 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "40a1b6fa-14c0-41ee-a78f-9259974f15e1"))
+    (pin "2"
+      (uuid "0b470d5d-769c-428b-a05d-e19a94c5b1d0"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW26")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 304.8 76.2)
+      (xy 302.26 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8ab66fbb-034f-4288-8490-f2b89832aada"))
+  (global_label "K_L"
+    (shape bidirectional)
+    (at 302.26 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "bddf2857-05ce-4508-8352-272e5704bf84")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 302.26 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 314.96 76.2)
+      (xy 317.5 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0ce5db5a-fc42-45ff-9ce1-931b2ebf100e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 317.5 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "609d13fa-36b2-471f-bccb-009635fbe551")
+    (property "Reference" "#PWR_KEYS_26"
+      (at 317.5 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 317.5 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 317.5 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 317.5 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "d8b1de5a-0d1e-422a-a386-d452d5c8c587"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_26")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 351.79 76.2 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c9ae1ac5-e1e0-4e70-b70c-91fb77753b8a")
+    (property "Reference" "SW27"
+      (at 349.25 69.552 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "DASH"
+      (at 349.25 80.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 351.79 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 351.79 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 351.79 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "e034a4ba-48ed-4cfe-b039-b33cf9dc3870"))
+    (pin "2"
+      (uuid "ed16cca0-1314-48d4-8ada-06e8f16c11c7"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW27")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 346.71 76.2)
+      (xy 344.17 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d6485029-6811-4fc0-8bad-1db8f1b278c6"))
+  (global_label "K_DASH"
+    (shape bidirectional)
+    (at 344.17 76.2 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "440d0b7b-fcbc-467e-b4e9-0fe6f52f4d88")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 344.17 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 356.87 76.2)
+      (xy 359.41 76.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fd0899a9-b8db-416f-b842-5a830d7dd686"))
+  (symbol
+    (lib_id "power:GND")
+    (at 359.41 76.2 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "0f80fc11-1261-4468-b4fe-892592dc7fda")
+    (property "Reference" "#PWR_KEYS_27"
+      (at 359.41 82.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 359.41 80 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 359.41 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 359.41 76.2 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7e4033f1-ff39-42f3-84d3-84ded535a5a2"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_27")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 44.45 90.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3aa2169c-56ba-41ba-9862-4275d9bc1040")
+    (property "Reference" "SW28"
+      (at 41.91 83.522 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "P"
+      (at 41.91 94.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 44.45 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 44.45 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 44.45 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "901f9b16-7252-44fa-816d-1ba32796e111"))
+    (pin "2"
+      (uuid "987e0b7d-47eb-4b12-8865-b535209cce4b"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW28")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 39.37 90.17)
+      (xy 36.83 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "78888ae0-59bc-4e80-863c-cbcc1182d1e5"))
+  (global_label "K_P"
+    (shape bidirectional)
+    (at 36.83 90.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "7fab6be6-aa8e-45f5-af27-4481fb5d85f4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 36.83 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 49.53 90.17)
+      (xy 52.07 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d4d7eeff-7510-41ea-9630-66aaa4e5f630"))
+  (symbol
+    (lib_id "power:GND")
+    (at 52.07 90.17 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "4fcd0869-9608-47dc-a922-6e4e5fd36006")
+    (property "Reference" "#PWR_KEYS_28"
+      (at 52.07 96.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 52.07 93.97 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 52.07 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 52.07 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "6ea97db0-d859-43a7-b3ff-aa2b1bd9f6d3"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_28")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 85.09 90.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "ca4b399c-7272-4b30-a007-1a6b3856b88f")
+    (property "Reference" "SW29"
+      (at 82.55 83.522 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "BACK"
+      (at 82.55 94.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 85.09 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 85.09 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 85.09 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "3adb46c5-a03b-45fe-98c5-cf3693b11867"))
+    (pin "2"
+      (uuid "84feb1a2-502c-40cb-8fb8-71b760a6e61a"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW29")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 80.01 90.17)
+      (xy 77.47 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ca3a5e7b-a013-4ad0-a7f6-c548c46865f5"))
+  (global_label "K_BACK"
+    (shape bidirectional)
+    (at 77.47 90.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "b7bc2290-a439-4907-a28b-962ef0d347b9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 77.47 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 90.17 90.17)
+      (xy 92.71 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "07eeec1c-e738-4bf5-8b92-db60bfa3c9f6"))
+  (symbol
+    (lib_id "power:GND")
+    (at 92.71 90.17 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "f25f7f6a-a2c8-465d-a932-f745c7b03b5a")
+    (property "Reference" "#PWR_KEYS_29"
+      (at 92.71 96.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 92.71 93.97 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 92.71 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 92.71 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "16a3b327-92fc-4d67-9fbe-297d65d3c821"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_29")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 127 90.17 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "4f52d9b2-22f4-4be9-99cb-d3df571e8832")
+    (property "Reference" "SW30"
+      (at 124.46 83.522 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "LINE"
+      (at 124.46 94.77 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 127 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 127 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 127 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "65936bce-27fa-47f7-a35e-25e3d5a3ad69"))
+    (pin "2"
+      (uuid "183126e1-da11-46a6-a7e8-c874b250e9d8"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW30")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 121.92 90.17)
+      (xy 119.38 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "51838599-ef97-4738-87c5-a60c470e1bec"))
+  (global_label "K_LINE"
+    (shape bidirectional)
+    (at 119.38 90.17 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "bf174806-2fc8-4271-9c0a-a09ef9147972")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 119.38 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 132.08 90.17)
+      (xy 134.62 90.17))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6e910596-3583-4d9b-8d23-0635474e54b3"))
+  (symbol
+    (lib_id "power:GND")
+    (at 134.62 90.17 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "fe2d6992-f1a3-4c5d-bd71-fa11195f5890")
+    (property "Reference" "#PWR_KEYS_30"
+      (at 134.62 96.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 134.62 93.97 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 134.62 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 134.62 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "b272cb7f-0754-4ef5-884a-51190378f559"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_30")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 49.53 118.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "96ab715e-2831-4ce6-8c47-2110a9a510bb")
+    (property "Reference" "SW31"
+      (at 46.99 111.462 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SPACE"
+      (at 46.99 122.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 49.53 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 49.53 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 49.53 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "1f5ca442-45c7-40a5-994a-c55945188d06"))
+    (pin "2"
+      (uuid "0aef5826-a276-4f4a-90dd-2a8a6e0dcc83"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW31")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 44.45 118.11)
+      (xy 41.91 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4d742e59-d292-4d89-b1e0-5982f8a3d556"))
+  (global_label "K_SPACE"
+    (shape bidirectional)
+    (at 41.91 118.11 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "026369ef-3b80-4441-9bfe-1c3c101c8b6a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 41.91 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 54.61 118.11)
+      (xy 57.15 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "456277e5-98ae-4a9c-b2cb-906cc91479b3"))
+  (symbol
+    (lib_id "power:GND")
+    (at 57.15 118.11 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "db85c9c4-c75d-468b-a4a2-aeb9f959060f")
+    (property "Reference" "#PWR_KEYS_31"
+      (at 57.15 124.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 57.15 121.91 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 57.15 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 57.15 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "aa81ae33-55b9-4269-bc03-4510d6705745"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_31")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 91.44 118.11 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "1ef816f7-a086-445d-93fe-fb305dfff371")
+    (property "Reference" "SW32"
+      (at 88.9 111.462 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "SPACE"
+      (at 88.9 122.71 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 91.44 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 91.44 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 91.44 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "c29ee03a-55d8-42e4-a3d0-7d3445789271"))
+    (pin "2"
+      (uuid "475e6b64-addf-4e91-a9f0-051d9959ed95"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW32")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 86.36 118.11)
+      (xy 83.82 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "daf2b346-23ad-4895-9e47-d84b439b6c59"))
+  (global_label "K_SPACE"
+    (shape bidirectional)
+    (at 83.82 118.11 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "0d5caca9-77f1-4da0-abc8-cae44cd545e9")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 83.82 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 96.52 118.11)
+      (xy 99.06 118.11))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e96193ba-6be3-48bf-9fc1-b8f385d6b690"))
+  (symbol
+    (lib_id "power:GND")
+    (at 99.06 118.11 90)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "6f9e80b0-f40a-44dc-87c9-8faee7ac136c")
+    (property "Reference" "#PWR_KEYS_32"
+      (at 99.06 124.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 99.06 121.91 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 99.06 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 99.06 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "a08bf3fa-4094-457b-ab83-8b91b81086c8"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_32")
+          (unit 1)))))
+  (symbol
+    (lib_id "SignParts:Conn_01x02")
+    (at 49.53 143.51 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "dc006011-fdc0-43a3-9583-4e1592ba92a3")
+    (property "Reference" "J2"
+      (at 52.07 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "LEVER, tab of the deck"
+      (at 52.07 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:Tab_Lever"
+      (at 49.53 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 49.53 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "763a4d62-a5f2-4a3f-8262-def0757e2eac"))
+    (pin "2"
+      (uuid "2376ca45-c96f-4665-88b2-ff2e892d9d2e"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "J2")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 44.45 143.51)
+      (xy 41.91 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2f7deee6-1cad-49c7-9191-d667dbacfd0e"))
+  (symbol
+    (lib_id "power:GND")
+    (at 41.91 143.51 270)
+    (unit 1)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "475bb26e-dc91-4bf5-a83d-4f6abeb677e8")
+    (property "Reference" "#PWR_KEYS_33"
+      (at 41.91 149.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Value" "GND"
+      (at 41.91 147.31 0)
+      (effects
+        (font
+          (size 1 1)) hide))
+    (property "Footprint" ""
+      (at 41.91 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" ""
+      (at 41.91 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "be358f2d-42aa-4606-8ac9-b44e20da3bde"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "#PWR_KEYS_33")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 44.45 146.05)
+      (xy 41.91 146.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3a86f1ef-6925-464b-94bd-9b67fda43842"))
+  (global_label "K_LEVER"
+    (shape bidirectional)
+    (at 41.91 146.05 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "2769a5e8-2047-415e-8abb-44441b91f15f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 41.91 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (symbol
+    (lib_id "SignParts:Conn_01x02")
+    (at 109.22 143.51 0)
+    (unit 1)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (uuid "2c5b74b5-afb9-4704-b657-c8a9eb2c93f9")
+    (property "Reference" "J3"
+      (at 111.76 140.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "LEVER, slot of the side plate"
+      (at 111.76 149.86 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:Slot_Lever"
+      (at 109.22 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 109.22 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "2c84d6cd-50aa-446d-aee1-c5ac84bb7082"))
+    (pin "2"
+      (uuid "04371131-953e-4403-836a-3136d2d48da4"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "J3")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 104.14 143.51)
+      (xy 101.6 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "87310077-66dd-43a4-a358-ab7b61eba9a1"))
+  (global_label "GND_SIDE"
+    (shape bidirectional)
+    (at 101.6 143.51 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid "e9743147-a332-4acc-af84-ed444dfb3f99")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 101.6 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right) hide)))
+  (wire
+    (pts
+      (xy 104.14 146.05)
+      (xy 101.6 146.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f117efa1-83c7-49b2-8102-b4056064d49c"))
+  (label "LEVER_SIDE"
+    (at 101.6 146.05 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "5eb220aa-c5bb-4214-8612-b5fb4fb6f1d4"))
+  (symbol
+    (lib_id "SignParts:SW_Push")
+    (at 179.07 146.05 0)
+    (unit 1)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "0c0d5fd5-382d-4f43-96a8-dd50c2f2df68")
+    (property "Reference" "SW33"
+      (at 176.53 139.402 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Value" "LEVER"
+      (at 176.53 150.65 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left)))
+    (property "Footprint" "SignParts:SW_Wuerth_430182095816"
+      (at 179.07 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "Datasheet" "~"
+      (at 179.07 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (property "MPN" "430182095816"
+      (at 179.07 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27)) hide))
+    (pin "1"
+      (uuid "7a6d197c-6d99-45c5-8561-ecd543f18e3e"))
+    (pin "2"
+      (uuid "dafec52d-ec6b-4dbb-85da-dece17bb1413"))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda/01f282cb-7627-470a-94d1-38affd22bb42"
+          (reference "SW33")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 173.99 146.05)
+      (xy 171.45 146.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e239d5b8-ad09-42f3-a575-05e9469ab459"))
+  (label "LEVER_SIDE"
+    (at 171.45 146.05 180)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid "abef18ee-98f3-4cc5-8dac-e701523d5a98"))
+  (wire
+    (pts
+      (xy 184.15 146.05)
+      (xy 186.69 146.05))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7ba5b58f-d28d-40fa-90e6-a39a3c14fd98"))
+  (global_label "GND_SIDE"
+    (shape bidirectional)
+    (at 186.69 146.05 0)
+    (fields_autoplaced)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid "ffa99427-ab96-438d-8e83-dbc3b2039d33")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 186.69 146.05 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left) hide)))
+  (text "The switches: 30 keys, space bar, lever"
+    (at 22.86 22.86 0)
+    (effects
+      (font
+        (size 2.2 2.2) bold)
+      (justify left bottom))
+    (uuid "5029465d-25b2-4048-9f5b-2ace4812b7d2")))

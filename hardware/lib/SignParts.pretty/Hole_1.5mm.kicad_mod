@@ -1,0 +1,28 @@
+(footprint "Hole_1.5mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Hole of 1.5 mm without copper")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 61a169a3-c995-4929-9e36-3544c7e979f2))
+  (fp_text value "Hole_1.5mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 321c81af-71a0-40fe-82f4-41463987be07))
+  (pad "" np_thru_hole circle
+    (at 0 0)
+    (size 1.5 1.5)
+    (drill 1.5)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 19de1f3e-d802-4eda-b045-194ebc2294ac)))

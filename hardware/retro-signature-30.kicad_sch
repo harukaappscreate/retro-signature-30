@@ -1,0 +1,491 @@
+(kicad_sch
+  (version 20230121)
+  (generator eeschema)
+  (uuid "9c6ab710-4a08-4720-8ede-24428a013fda")
+  (paper "A3")
+  (title_block
+    (title "RETRO SIGNATURE 30")
+    (date "2026-12-28")
+    (rev "0.1")
+    (company "haruka_apps")
+    (comment 1 "Retro Board Jam 2026 entry - not built, not tested")
+    (comment 2 "License: MIT (c) 2026 haruka_apps"))
+  (lib_symbols)
+  (sheet
+    (at 35 60)
+    (size 84 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 236 214 1))
+    (uuid "d3b9c9d9-a754-4c3e-9f33-44d507b07fa3")
+    (property "Sheetname" "Power"
+      (at 35 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-signature-30-power.kicad_sch"
+      (at 35 94.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "2")))))
+  (sheet
+    (at 165 60)
+    (size 84 44)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 222 236 255 1))
+    (uuid "0c68ec55-41dc-477f-ba17-fea535c3212d")
+    (property "Sheetname" "MCU"
+      (at 165 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-signature-30-mcu.kicad_sch"
+      (at 165 104.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "3")))))
+  (sheet
+    (at 300 60)
+    (size 88 48)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 244 204 1))
+    (uuid "22527dbd-a43e-4740-a04d-45f265aec90a")
+    (property "Sheetname" "Key readers"
+      (at 300 59.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-signature-30-readers.kicad_sch"
+      (at 300 108.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "4")))))
+  (sheet
+    (at 300 134)
+    (size 88 40)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 236 236 236 1))
+    (uuid "01f282cb-7627-470a-94d1-38affd22bb42")
+    (property "Sheetname" "Keys"
+      (at 300 133.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-signature-30-keys.kicad_sch"
+      (at 300 174.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "5")))))
+  (sheet
+    (at 35 128)
+    (size 84 28)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 226 244 226 1))
+    (uuid "eeb1c97e-fe19-42a2-85b9-4cdffe55088b")
+    (property "Sheetname" "Display"
+      (at 35 127.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-signature-30-display.kicad_sch"
+      (at 35 156.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "6")))))
+  (sheet
+    (at 165 132)
+    (size 84 34)
+    (fields_autoplaced)
+    (stroke
+      (width 0.3)
+      (type solid))
+    (fill
+      (color 255 226 226 1))
+    (uuid "fff91e75-1298-4eb0-869e-277d3e1ffbe3")
+    (property "Sheetname" "Sound"
+      (at 165 131.3 0)
+      (effects
+        (font
+          (size 2 2))
+        (justify left bottom)))
+    (property "Sheetfile" "retro-signature-30-sound.kicad_sch"
+      (at 165 166.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify left top)))
+    (instances
+      (project "retro-signature-30"
+        (path "/9c6ab710-4a08-4720-8ede-24428a013fda"
+          (page "7")))))
+  (text "USB-C, 5 V (power and USB of the ESP32-S3)"
+    (at 38 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "7b7131b6-d1dc-496d-93f0-238bd5536d6d"))
+  (text "ESD, PTC 1.1 A, surge diode"
+    (at 38 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "e6c980c1-9931-4ec5-8f75-3f31e830251d"))
+  (text "AP2112K: 3.3 V, up to 600 mA"
+    (at 38 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "5613cad6-c6d3-41c6-a219-c95f1b531646"))
+  (text "ESP32-S3-WROOM-1-N16R8"
+    (at 168 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "090ee515-ecc3-4a62-a1c8-a857bd408fa2"))
+  (text "Name -> tune, four voices, score on paper"
+    (at 168 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4a3f1893-9650-4f5e-bcc4-33ff09d6c6c3"))
+  (text "The same name gives the same tune"
+    (at 168 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "c4394e3a-92b7-406b-9e98-139d848077dd"))
+  (text "on every machine"
+    (at 168 83.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "9ca8a4bc-530b-4ddf-a0d5-b8c48baf1fd2"))
+  (text "2 x TCA9555, 32 inputs, all in use"
+    (at 303 67.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "d345b539-cb37-428f-b087-2580066ca1a5"))
+  (text "The order of the inputs is the order"
+    (at 303 72.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "f7291bad-e356-4e3f-b95d-0fe601e740d7"))
+  (text "of the bars in the fan, so 30 wires"
+    (at 303 77.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "d7675af6-fbb2-453e-b989-c8c3c599b725"))
+  (text "reach the chips on one side of the board,"
+    (at 303 83.1 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "4f298a32-516d-481a-abed-df698bf1e00d"))
+  (text "without a single via"
+    (at 303 88.3 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "d820bcfc-9006-471c-8718-0dd22f9bace7"))
+  (text "33 switches of 9.5 mm (Wuerth 430182095816)"
+    (at 303 141.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "44ac4b30-e433-45bd-a92e-b4dbd4bec76a"))
+  (text "30 gold lines, each through its own bar"
+    (at 303 146.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "23810628-aad7-4b0b-a026-ebcf0db0c7c7"))
+  (text "Lever: on the side plate, joined by solder"
+    (at 303 151.9 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "3ded847f-c005-408a-b2cd-287228be54d6"))
+  (text "Newhaven NHD-2.8-240320AF-CSXP-F"
+    (at 38 135.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "234e518d-ef79-41ed-84bb-49bc9de2a280"))
+  (text "4-wire SPI, backlight below 20 mA"
+    (at 38 140.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "1f97df24-373d-46d8-8f1f-1672f4e22f76"))
+  (text "MAX98357A, 28 mm speaker, 8 ohm"
+    (at 168 139.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "6950fbd8-b1ac-4ec2-98dd-6632cbf9f597"))
+  (text "Volume and speed: knobs under the spools"
+    (at 168 144.7 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "56c22e9a-6efc-4d7a-89c0-c0e7d6d15b74"))
+  (polyline
+    (pts
+      (xy 119 77)
+      (xy 165 77))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "5cf81e7f-cf67-44c4-97d0-4799c3b3de81"))
+  (polyline
+    (pts
+      (xy 162.7489 78.0874)
+      (xy 165 77)
+      (xy 162.7489 75.9126))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "f10ad52b-13ec-461d-8c24-f99ad0cc087f"))
+  (text "3V3, 5V0, USB"
+    (at 134 76 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "477f1b31-5089-4abd-96df-4c90caa0f150"))
+  (polyline
+    (pts
+      (xy 300 80)
+      (xy 249 80))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "c6187a32-1485-4717-b587-c237b1d98808"))
+  (polyline
+    (pts
+      (xy 251.2511 78.9126)
+      (xy 249 80)
+      (xy 251.2511 81.0874))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "65402452-ff4b-48d7-9fd7-1f6aeeacda75"))
+  (text "I2C, KEY_INT"
+    (at 262 78 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "07e7e72c-f6d0-49c9-9485-250ecdd05e6c"))
+  (polyline
+    (pts
+      (xy 344 134)
+      (xy 344 108))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "7842cca1-f497-4ccd-9deb-4406b220653e"))
+  (polyline
+    (pts
+      (xy 345.0874 110.2511)
+      (xy 344 108)
+      (xy 342.9126 110.2511))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "ca5f9958-43e6-464d-a763-836ff55fa1ed"))
+  (text "32 wires"
+    (at 347 122 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "a8a71ae2-4929-4bbb-a1de-eb61505a6ceb"))
+  (polyline
+    (pts
+      (xy 165 98)
+      (xy 119 138))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "6b7ea4c4-f4f2-4098-96fb-8d28e31a29c0"))
+  (polyline
+    (pts
+      (xy 119.9852 135.7023)
+      (xy 119 138)
+      (xy 121.4122 137.3434))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "a09cc6a2-ca57-463b-a9f8-8adf9140ef30"))
+  (text "SPI"
+    (at 137 126 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "9e0d20aa-a339-4178-92ce-f2970174a867"))
+  (polyline
+    (pts
+      (xy 207 104)
+      (xy 207 132))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "f14c812d-f427-4197-82b9-8d65acdf5c48"))
+  (polyline
+    (pts
+      (xy 205.9126 129.7489)
+      (xy 207 132)
+      (xy 208.0874 129.7489))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "ca34d9c7-7600-4fb6-8ffa-d553f274a4f1"))
+  (text "I2S"
+    (at 210 119 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "9a716c5a-5208-410e-a172-0a984b6dbbee"))
+  (polyline
+    (pts
+      (xy 190 132)
+      (xy 190 104))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "c43a9c4c-899f-4c64-98d0-4d7985f9bbd4"))
+  (polyline
+    (pts
+      (xy 191.0874 106.2511)
+      (xy 190 104)
+      (xy 188.9126 106.2511))
+    (stroke
+      (width 0.4)
+      (type default))
+    (uuid "4c4f5274-de4c-47e0-a954-49e1576aa36c"))
+  (text "knobs"
+    (at 176 119 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "46de3424-a90d-4df5-9b6f-b10f257fa574"))
+  (text "RETRO SIGNATURE 30"
+    (at 35 30 0)
+    (effects
+      (font
+        (size 4 4) bold)
+      (justify left bottom))
+    (uuid "2cba3af5-5526-47ff-94fb-a0cf4ea73b3a"))
+  (text "A typewriter made of 57 pieces of one circuit board. Type a name, push the lever, and it plays the theme of that name.  (rev 0.1, 2026-12-28)"
+    (at 35 37 0)
+    (effects
+      (font
+        (size 2 2))
+      (justify left bottom))
+    (uuid "b5212952-14b2-4d0c-b943-7055e0534b86"))
+  (text "Not built, not tested. No warranty."
+    (at 35 200 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "dabf1c3e-1b82-448d-9772-c762188b6780"))
+  (text "The display connector looks to the back of the machine: contact n of the connector meets contact 41-n of the display."
+    (at 35 205.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "448b0445-962f-4715-bd48-873064402e53"))
+  (text "K_x = wire of a key, from the switch through the gold bar to the resistor. P_x = the same wire from the resistor to the chip. The lever is on another piece: GND_SIDE and LEVER_SIDE are joined to GND and K_LEVER with solder."
+    (at 35 211 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "116a61df-5496-459b-aef9-9e4ee9137177"))
+  (text "GPIO 45 and 46 must be low at reset: they have no pull-ups."
+    (at 35 216.5 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left bottom))
+    (uuid "75c57bab-0654-4845-b75c-92f9a1bba0a6"))
+  (sheet_instances
+    (path "/"
+      (page "1"))))

@@ -1,0 +1,28 @@
+(footprint "Slot_14mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Plated slot of 1.9 x 15.3 mm for a tab of 14 mm. Not connected, only for soldering")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp d8a80602-d21f-43df-a1a7-5ae5f540134b))
+  (fp_text value "Slot_14mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp a6e1f4c9-8140-4f17-96ac-f88a154a5e5d))
+  (pad "" thru_hole oval
+    (at 0 0)
+    (size 16.7 3.3)
+    (drill oval 15.3 1.9)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 384109ac-a8b2-4cca-ad0b-4649d439fa01)))

@@ -1,0 +1,197 @@
+{
+ "note": "32 inputs in the order of the fan, from left to right. Made by design.py; the schematic and the firmware use it",
+ "inputs": [
+  {
+   "key": "LEVER",
+   "chip": 32,
+   "port": 0,
+   "bit": 0
+  },
+  {
+   "key": "Q",
+   "chip": 32,
+   "port": 0,
+   "bit": 1
+  },
+  {
+   "key": "A",
+   "chip": 32,
+   "port": 0,
+   "bit": 2
+  },
+  {
+   "key": "Z",
+   "chip": 32,
+   "port": 0,
+   "bit": 3
+  },
+  {
+   "key": "W",
+   "chip": 32,
+   "port": 0,
+   "bit": 4
+  },
+  {
+   "key": "S",
+   "chip": 32,
+   "port": 0,
+   "bit": 5
+  },
+  {
+   "key": "X",
+   "chip": 32,
+   "port": 0,
+   "bit": 6
+  },
+  {
+   "key": "E",
+   "chip": 32,
+   "port": 0,
+   "bit": 7
+  },
+  {
+   "key": "D",
+   "chip": 32,
+   "port": 1,
+   "bit": 0
+  },
+  {
+   "key": "C",
+   "chip": 32,
+   "port": 1,
+   "bit": 1
+  },
+  {
+   "key": "R",
+   "chip": 32,
+   "port": 1,
+   "bit": 2
+  },
+  {
+   "key": "F",
+   "chip": 32,
+   "port": 1,
+   "bit": 3
+  },
+  {
+   "key": "V",
+   "chip": 32,
+   "port": 1,
+   "bit": 4
+  },
+  {
+   "key": "T",
+   "chip": 32,
+   "port": 1,
+   "bit": 5
+  },
+  {
+   "key": "G",
+   "chip": 32,
+   "port": 1,
+   "bit": 6
+  },
+  {
+   "key": "B",
+   "chip": 32,
+   "port": 1,
+   "bit": 7
+  },
+  {
+   "key": "Y",
+   "chip": 33,
+   "port": 0,
+   "bit": 0
+  },
+  {
+   "key": "H",
+   "chip": 33,
+   "port": 0,
+   "bit": 1
+  },
+  {
+   "key": "N",
+   "chip": 33,
+   "port": 0,
+   "bit": 2
+  },
+  {
+   "key": "U",
+   "chip": 33,
+   "port": 0,
+   "bit": 3
+  },
+  {
+   "key": "J",
+   "chip": 33,
+   "port": 0,
+   "bit": 4
+  },
+  {
+   "key": "M",
+   "chip": 33,
+   "port": 0,
+   "bit": 5
+  },
+  {
+   "key": "I",
+   "chip": 33,
+   "port": 0,
+   "bit": 6
+  },
+  {
+   "key": "K",
+   "chip": 33,
+   "port": 0,
+   "bit": 7
+  },
+  {
+   "key": ".",
+   "chip": 33,
+   "port": 1,
+   "bit": 0
+  },
+  {
+   "key": "O",
+   "chip": 33,
+   "port": 1,
+   "bit": 1
+  },
+  {
+   "key": "L",
+   "chip": 33,
+   "port": 1,
+   "bit": 2
+  },
+  {
+   "key": "-",
+   "chip": 33,
+   "port": 1,
+   "bit": 3
+  },
+  {
+   "key": "P",
+   "chip": 33,
+   "port": 1,
+   "bit": 4
+  },
+  {
+   "key": "BACK",
+   "chip": 33,
+   "port": 1,
+   "bit": 5
+  },
+  {
+   "key": "_",
+   "chip": 33,
+   "port": 1,
+   "bit": 6
+  },
+  {
+   "key": "SPACE",
+   "chip": 33,
+   "port": 1,
+   "bit": 7
+  }
+ ]
+}

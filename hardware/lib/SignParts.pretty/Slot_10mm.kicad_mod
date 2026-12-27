@@ -1,0 +1,28 @@
+(footprint "Slot_10mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Plated slot of 1.9 x 11.3 mm for a tab of 10 mm. Not connected, only for soldering")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp f4e4d3ff-5086-4a86-8fe7-668dc32bbb2e))
+  (fp_text value "Slot_10mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 87147787-1b55-4b3b-aa36-2b071e9c3c69))
+  (pad "" thru_hole oval
+    (at 0 0)
+    (size 12.7 3.3)
+    (drill oval 11.3 1.9)
+    (layers "*.Cu" "*.Mask")
+    (tstamp caa44b89-39d6-4cc7-a2cf-c7e1bc127e67)))

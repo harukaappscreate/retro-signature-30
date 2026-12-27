@@ -1,0 +1,5 @@
+ORDERNO=(82.2,112.0)
+ftext(d.TITLE,221.5,160.0,4.4,'elite'); ftext('57 PIECES, ONE TYPEWRITER',221.5,167.0,2.5); ftext('Break them out, file the edges,',221.5,174.0,2.1,'reg'); ftext('push the tabs through the slots, solder.',221.5,177.6,2.1,'reg')
+ftext('KEY TOPS',136.0,14.0,3.0); ftext('Keep all 30 together, glue them',136.0,19.0,2.0,'reg'); ftext('on the switches, then cut.',136.0,22.4,2.0,'reg')
+ftext('SCREEN WINDOW',82.2,92.0,3.0); ftext('order number:',82.2,107.6,2.0,'reg')
+ftext('LEVER',26.0,20.0,3.0); ftext('haruka_apps 2026',184.0,304.0,3.0); ftext('MIT License',184.0,309.0,2.4,'reg')

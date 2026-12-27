@@ -1,0 +1,28 @@
+(footprint "Hole_6.1mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Hole of 6.1 mm without copper")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp d106ce9d-1016-4b9c-a0f1-ecf5e7ec571e))
+  (fp_text value "Hole_6.1mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 11ae0869-0670-4a41-937c-a2d44f123911))
+  (pad "" np_thru_hole circle
+    (at 0 0)
+    (size 6.1 6.1)
+    (drill 6.1)
+    (layers "*.Cu" "*.Mask")
+    (tstamp 6ab88df4-0f3d-4008-a8c7-e122f7231e0b)))

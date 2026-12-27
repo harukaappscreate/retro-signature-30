@@ -1,0 +1,10 @@
+[package]
+name = "signature-sound"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Four voices and a drum for a tune, made from arithmetic"
+
+[dependencies]
+signature-tune = { path = "../tune" }
+libm = "0.2"

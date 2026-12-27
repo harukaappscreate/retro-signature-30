@@ -1,0 +1,37 @@
+[package]
+name = "retro-signature-30"
+description = "RETRO SIGNATURE 30: a typewriter that turns a name into a tune, on an ESP32-S3"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+authors = ["haruka_apps"]
+
+[[bin]]
+name = "retro-signature-30"
+path = "src/main.rs"
+test = false
+bench = false
+
+[dependencies]
+signature-machine = { path = "../software/machine" }
+esp-hal = { version = "~1.2.2", features = ["esp32s3", "unstable"] }
+esp-bootloader-esp-idf = { version = "0.6.0", features = ["esp32s3"] }
+critical-section = "1.2.0"
+xtensa-lx = "0.13.0"
+
+[features]
+# For the machine that QEMU imitates, and for an ESP32-S3 without this board:
+# a name types itself, the sound is only made and thrown away, the paper is text.
+bare = []
+
+[profile.release]
+codegen-units = 1
+debug = 2
+lto = "fat"
+opt-level = 3
+
+[patch.crates-io]
+# Fix split global_asm! in Reset (rustc does not guarantee the order of separate items).
+xtensa-lx-rt = { path = "patches/xtensa-lx-rt" }
+
+[workspace]

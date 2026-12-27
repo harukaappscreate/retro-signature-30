@@ -1,0 +1,32 @@
+(footprint "Tab_10mm"
+  (version 20221018)
+  (generator pcbnew)
+  (layer "F.Cu")
+  (descr "Gold on both sides of a tab, 10 mm wide. Not connected, only for soldering")
+  (attr board_only exclude_from_pos_files exclude_from_bom)
+  (fp_text reference "REF**"
+    (at 0 -1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp 4582e807-7fbe-4935-b080-025ac5dff6bc))
+  (fp_text value "Tab_10mm"
+    (at 0 1.2)
+    (layer "F.Fab")
+    (effects
+      (font
+        (size 1 1)
+        (thickness 0.15)))
+    (tstamp dc0dca68-5aa7-4e6a-b693-dadc6a2837b7))
+  (pad "" smd rect
+    (at -0.65 0)
+    (size 3.1 9.4)
+    (layers "F.Cu" "F.Mask")
+    (tstamp d06bd843-f8a8-4448-acc6-67b668485b34))
+  (pad "" smd rect
+    (at -0.65 0)
+    (size 3.1 9.4)
+    (layers "B.Cu" "B.Mask")
+    (tstamp 66f519f1-6556-4291-9169-b1ac7cb293aa)))
